@@ -1,0 +1,11 @@
+.
+├─ notebooks/                      # Python “source” notebooks (.py) or .ipynb
+│  ├─ 10_job_demo.py
+│  └─ 20_transform.py
+├─ tests/
+│  └─ test_smoke.py
+├─ .databricks/                    # Asset Bundles config
+│  └─ bundle.yml
+├─ requirements.txt
+├─ .github/workflows/ci-cd.yml
+└─ README.md
